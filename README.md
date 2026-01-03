@@ -28,6 +28,22 @@ Localization Extensions provides some helpful tools for working with localized c
 
 Umbraco's `Name()` returns the name of an `IPublishedContent` item for the current culture. The `NameOrDefault()` extension can be used on `IPublishedContent` to get the node name for the current culture or fallback to the default culture if no value is found.
 
+### URL Providers
+
+Umbraco's [`DefaultUrlProvider`](https://docs.umbraco.com/umbraco-cms/reference/routing/request-pipeline/outbound-pipeline#how-the-default-url-provider-works) returns the URL for a given node in the current culture, or `#` if that node is not published in the current culture.
+
+The `LanguageFallbackUrlProvider` will change this behaviour to always return the URL in the current culture or fallback to the URL from the configured fallback or default cultures.
+
+```
+public class Composer : IComposer
+{
+    public void Compose(IUmbracoBuilder builder)
+    {
+        builder.UrlProviders().FallbackToLanguage();
+    }
+}
+```
+
 ## Contribution guidelines
 
 To raise a new bug, create an issue on the GitHub repository. To fix a bug or add new features, fork the repository and send a pull request with your changes. Feel free to add ideas to the repository's issues list if you would to discuss anything related to the library.

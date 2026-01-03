@@ -20,6 +20,14 @@ To install from within Visual Studio, use the NuGet Package Manager UI or run th
 
     PM> Install-Package Our.Umbraco.Extensions.Localization
 
+## Usage
+
+Localization Extensions provides some helpful tools for working with localized content in Umbraco.
+
+### Published Content
+
+Umbraco's `Name()` returns the name of an `IPublishedContent` item for the current culture. The `NameOrDefault()` extension can be used on `IPublishedContent` to get the node name for the current culture or fallback to the default culture if no value is found.
+
 ## Contribution guidelines
 
 To raise a new bug, create an issue on the GitHub repository. To fix a bug or add new features, fork the repository and send a pull request with your changes. Feel free to add ideas to the repository's issues list if you would to discuss anything related to the library.

@@ -24,6 +24,14 @@ To install from within Visual Studio, use the NuGet Package Manager UI or run th
 
 Localization Extensions provides some helpful tools for working with localized content in Umbraco.
 
+### Backoffice Cultures
+
+When working in a site with multiple cultures defined, Umbraco shows every configured culture as an option on every content item within the CMS.
+
+Localization Extensions filters the list of available cultures to include only those attached to hostnames on the current or ancestor nodes in the tree, allowing greater control over permissions and improving editor experience where many cultures are defined.
+
+If a node already exists in a given culture that culture will always be shown regardless of if a hostname exists. The default and mandatory cultures will also always be shown.
+
 ### Published Content
 
 Umbraco's `Name()` returns the name of an `IPublishedContent` item for the current culture. The `NameOrDefault()` extension can be used on `IPublishedContent` to get the node name for the current culture or fallback to the default culture if no value is found.

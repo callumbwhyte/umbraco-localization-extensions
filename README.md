@@ -60,6 +60,10 @@ To raise a new bug, create an issue on the GitHub repository. To fix a bug or ad
 
 This project is maintained by [Callum Whyte](https://callumwhyte.com/) and contributors. If you have any questions about the project please raising an issue on GitHub.
 
+## Credits
+
+The package logo uses the [Globe](https://thenounproject.com/icon/globe-1779095/) icon from the [Noun Project](https://thenounproject.com/) by [il Capitano](https://thenounproject.com/creator/il.capitano/), licensed under [CC BY 3.0 US](https://creativecommons.org/licenses/by/3.0/us/).
+
 ## License
 
 Copyright &copy; 2026 [Callum Whyte](https://callumwhyte.com/), and other contributors
